@@ -1,1 +1,1 @@
-1- conception et implémentation de nouvelles fonctionnnalites selon les sépcifications définies.
+2.coorection de bugs et optimisation du code pour amélorer les performances.
